@@ -1,6 +1,6 @@
-# Python lernen: Lager-Uebungen
+# Python lernen: Lager-Übung
 
-Meine Uebungen zum Programmieren-Lernen mit Python. Als Beispiel dient ein kleines Lager mit Artikeln und Bestaenden. Ich komme aus dem Supply Chain Management und baue so Schritt fuer Schritt Programmierkenntnisse auf.
+Meine Übungen zum Programmieren-Lernen mit Python. Als Beispiel dient ein kleines Lager mit Artikeln und Beständen. Ich komme aus dem Supply Chain Management und baue so Schritt für Schritt Programmierkenntnisse auf.
 
 ## Inhalt
 
@@ -12,4 +12,4 @@ Meine Uebungen zum Programmieren-Lernen mit Python. Als Beispiel dient ein klein
 
 ## Ziel
 
-Python-Grundlagen aufbauen und spaeter Lieferketten- und Standortdaten auswerten.
+Python-Grundlagen aufbauen und später Lieferketten- und Standortdaten auswerten.
