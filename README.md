@@ -1,4 +1,4 @@
-# Python lernen: Lager-Übung
+# Python lernen: Lager-Übungen
 
 Meine Übungen zum Programmieren-Lernen mit Python. Als Beispiel dient ein kleines Lager mit Artikeln und Beständen. Ich komme aus dem Supply Chain Management und baue so Schritt für Schritt Programmierkenntnisse auf.
 
