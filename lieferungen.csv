@@ -1,0 +1,201 @@
+lieferung_id,lieferant,produkt,menge,lieferzeit_geplant,lieferzeit_tatsaechlich
+1001,Schmidt GmbH,Schrauben,100,8,6
+1002,Nordtrans GmbH,Federn,1000,9,11
+1003,Krause und Sohn,Schrauben,200,10,10
+1004,Schmidt GmbH,Schrauben,500,10,12
+1005,Mueller AG,Dichtungen,500,6,7
+1006,Nordtrans GmbH,Dichtungen,50,4,7
+1007,Nordtrans GmbH,Federn,200,7,8
+1008,Schmidt GmbH,Dichtungen,500,8,9
+1009,Krause und Sohn,Kabelbinder,50,4,3
+1010,Krause und Sohn,Kabelbinder,1000,10,11
+1011,Mueller AG,Federn,1000,9,5
+1012,Schmidt GmbH,Muttern,50,6,5
+1013,Nordtrans GmbH,Muttern,500,4,5
+1014,Bauer KG,Kabelbinder,500,4,3
+1015,Nordtrans GmbH,Dichtungen,1000,7,5
+1016,Nordtrans GmbH,Kabelbinder,500,10,10
+1017,Bauer KG,Muttern,1000,7,8
+1018,Krause und Sohn,Dichtungen,100,10,10
+1019,Mueller AG,Kabelbinder,500,10,8
+1020,Nordtrans GmbH,Dichtungen,200,3,6
+1021,Krause und Sohn,Federn,200,4,3
+1022,Krause und Sohn,Kabelbinder,500,5,6
+1023,Schmidt GmbH,Muttern,500,7,8
+1024,Bauer KG,Schrauben,50,10,10
+1025,Schmidt GmbH,Schrauben,1000,10,7
+1026,Bauer KG,Schrauben,1000,6,5
+1027,Schmidt GmbH,Muttern,50,7,6
+1028,Mueller AG,Muttern,1000,10,9
+1029,Bauer KG,Federn,200,10,7
+1030,Schmidt GmbH,Muttern,100,9,7
+1031,Nordtrans GmbH,Muttern,1000,7,6
+1032,Bauer KG,Schrauben,50,9,10
+1033,Krause und Sohn,Dichtungen,50,4,5
+1034,Schmidt GmbH,Dichtungen,200,10,11
+1035,Krause und Sohn,Kabelbinder,1000,8,9
+1036,Nordtrans GmbH,Muttern,1000,5,5
+1037,Nordtrans GmbH,Federn,100,6,5
+1038,Schmidt GmbH,Schrauben,100,9,10
+1039,Bauer KG,Schrauben,500,3,1
+1040,Bauer KG,Schrauben,100,10,7
+1041,Nordtrans GmbH,Muttern,100,6,9
+1042,Bauer KG,Dichtungen,500,9,8
+1043,Nordtrans GmbH,Muttern,200,9,13
+1044,Bauer KG,Kabelbinder,500,7,7
+1045,Krause und Sohn,Kabelbinder,500,7,6
+1046,Schmidt GmbH,Schrauben,100,7,7
+1047,Bauer KG,Dichtungen,500,3,8
+1048,Nordtrans GmbH,Schrauben,200,5,5
+1049,Bauer KG,Federn,100,8,7
+1050,Schmidt GmbH,Federn,1000,7,6
+1051,Bauer KG,Muttern,50,7,5
+1052,Mueller AG,Kabelbinder,100,4,5
+1053,Schmidt GmbH,Muttern,50,3,3
+1054,Nordtrans GmbH,Dichtungen,1000,8,5
+1055,Schmidt GmbH,Dichtungen,50,7,8
+1056,Schmidt GmbH,Dichtungen,500,9,9
+1057,Schmidt GmbH,Schrauben,50,3,3
+1058,Nordtrans GmbH,Dichtungen,500,8,10
+1059,Nordtrans GmbH,Muttern,1000,3,7
+1060,Krause und Sohn,Schrauben,200,9,9
+1061,Nordtrans GmbH,Dichtungen,50,7,3
+1062,Krause und Sohn,Dichtungen,200,3,5
+1063,Mueller AG,Federn,50,4,6
+1064,Nordtrans GmbH,Muttern,1000,8,13
+1065,Schmidt GmbH,Schrauben,100,4,5
+1066,Nordtrans GmbH,Federn,200,8,11
+1067,Schmidt GmbH,Kabelbinder,500,9,8
+1068,Bauer KG,Muttern,100,9,9
+1069,Bauer KG,Federn,500,3,2
+1070,Mueller AG,Muttern,50,5,3
+1071,Schmidt GmbH,Dichtungen,100,7,6
+1072,Nordtrans GmbH,Muttern,1000,4,5
+1073,Schmidt GmbH,Dichtungen,50,7,6
+1074,Schmidt GmbH,Kabelbinder,50,6,8
+1075,Bauer KG,Kabelbinder,200,5,10
+1076,Bauer KG,Dichtungen,100,7,6
+1077,Mueller AG,Kabelbinder,1000,8,8
+1078,Mueller AG,Muttern,500,6,9
+1079,Bauer KG,Federn,500,10,15
+1080,Schmidt GmbH,Schrauben,200,5,3
+1081,Mueller AG,Schrauben,1000,7,12
+1082,Bauer KG,Federn,50,7,11
+1083,Krause und Sohn,Muttern,1000,9,6
+1084,Schmidt GmbH,Muttern,500,4,3
+1085,Mueller AG,Muttern,100,7,8
+1086,Mueller AG,Federn,200,7,13
+1087,Mueller AG,Schrauben,1000,5,9
+1088,Krause und Sohn,Dichtungen,1000,9,9
+1089,Bauer KG,Muttern,50,3,5
+1090,Schmidt GmbH,Dichtungen,50,3,5
+1091,Mueller AG,Federn,100,7,10
+1092,Bauer KG,Dichtungen,500,4,6
+1093,Schmidt GmbH,Schrauben,200,4,3
+1094,Krause und Sohn,Schrauben,1000,10,11
+1095,Nordtrans GmbH,Kabelbinder,1000,6,10
+1096,Mueller AG,Schrauben,50,4,3
+1097,Krause und Sohn,Muttern,200,7,7
+1098,Krause und Sohn,Dichtungen,500,8,9
+1099,Krause und Sohn,Muttern,200,8,9
+1100,Mueller AG,Federn,500,9,16
+1101,Bauer KG,Muttern,500,5,4
+1102,Mueller AG,Schrauben,200,8,12
+1103,Mueller AG,Dichtungen,100,10,12
+1104,Mueller AG,Federn,50,5,11
+1105,Mueller AG,Kabelbinder,50,7,6
+1106,Nordtrans GmbH,Kabelbinder,200,8,8
+1107,Schmidt GmbH,Federn,1000,10,13
+1108,Bauer KG,Dichtungen,200,9,8
+1109,Schmidt GmbH,Federn,200,9,9
+1110,Bauer KG,Federn,1000,8,9
+1111,Krause und Sohn,Schrauben,50,10,11
+1112,Bauer KG,Dichtungen,200,4,3
+1113,Schmidt GmbH,Federn,200,6,7
+1114,Schmidt GmbH,Federn,50,6,4
+1115,Schmidt GmbH,Kabelbinder,100,5,5
+1116,Nordtrans GmbH,Dichtungen,50,5,9
+1117,Nordtrans GmbH,Federn,100,9,10
+1118,Schmidt GmbH,Dichtungen,500,3,1
+1119,Schmidt GmbH,Muttern,500,5,3
+1120,Mueller AG,Dichtungen,200,8,10
+1121,Nordtrans GmbH,Dichtungen,50,10,12
+1122,Krause und Sohn,Schrauben,500,5,7
+1123,Mueller AG,Dichtungen,200,7,11
+1124,Nordtrans GmbH,Dichtungen,100,9,8
+1125,Nordtrans GmbH,Federn,1000,3,7
+1126,Mueller AG,Federn,50,10,8
+1127,Nordtrans GmbH,Dichtungen,100,8,5
+1128,Schmidt GmbH,Dichtungen,1000,5,5
+1129,Nordtrans GmbH,Muttern,50,9,6
+1130,Krause und Sohn,Muttern,500,6,4
+1131,Nordtrans GmbH,Dichtungen,500,5,2
+1132,Bauer KG,Dichtungen,500,8,9
+1133,Nordtrans GmbH,Muttern,100,6,10
+1134,Bauer KG,Schrauben,200,3,6
+1135,Mueller AG,Dichtungen,100,5,12
+1136,Krause und Sohn,Muttern,50,5,7
+1137,Bauer KG,Federn,50,5,4
+1138,Mueller AG,Federn,200,6,10
+1139,Nordtrans GmbH,Muttern,200,4,1
+1140,Bauer KG,Kabelbinder,50,3,5
+1141,Schmidt GmbH,Dichtungen,200,4,2
+1142,Schmidt GmbH,Federn,100,5,8
+1143,Schmidt GmbH,Muttern,100,9,9
+1144,Bauer KG,Muttern,200,10,10
+1145,Bauer KG,Dichtungen,100,9,10
+1146,Mueller AG,Federn,1000,10,10
+1147,Krause und Sohn,Muttern,50,4,4
+1148,Schmidt GmbH,Federn,100,8,7
+1149,Schmidt GmbH,Kabelbinder,50,5,6
+1150,Nordtrans GmbH,Dichtungen,200,5,10
+1151,Mueller AG,Dichtungen,200,9,15
+1152,Krause und Sohn,Schrauben,100,5,5
+1153,Nordtrans GmbH,Federn,1000,6,11
+1154,Schmidt GmbH,Dichtungen,50,8,8
+1155,Krause und Sohn,Federn,1000,10,9
+1156,Schmidt GmbH,Dichtungen,50,7,10
+1157,Schmidt GmbH,Federn,50,3,6
+1158,Krause und Sohn,Federn,500,10,11
+1159,Nordtrans GmbH,Schrauben,50,3,6
+1160,Krause und Sohn,Muttern,1000,4,5
+1161,Mueller AG,Schrauben,1000,3,10
+1162,Nordtrans GmbH,Dichtungen,100,4,5
+1163,Mueller AG,Kabelbinder,100,10,13
+1164,Krause und Sohn,Federn,200,6,8
+1165,Krause und Sohn,Kabelbinder,100,3,2
+1166,Schmidt GmbH,Federn,500,10,10
+1167,Krause und Sohn,Schrauben,1000,3,2
+1168,Krause und Sohn,Dichtungen,100,5,5
+1169,Nordtrans GmbH,Federn,50,8,9
+1170,Mueller AG,Federn,50,5,10
+1171,Nordtrans GmbH,Federn,100,8,11
+1172,Krause und Sohn,Schrauben,50,9,8
+1173,Krause und Sohn,Schrauben,200,9,10
+1174,Bauer KG,Dichtungen,50,7,8
+1175,Mueller AG,Federn,50,5,8
+1176,Krause und Sohn,Dichtungen,500,3,3
+1177,Nordtrans GmbH,Muttern,500,3,11
+1178,Schmidt GmbH,Schrauben,100,7,6
+1179,Schmidt GmbH,Schrauben,500,7,8
+1180,Mueller AG,Federn,100,4,8
+1181,Nordtrans GmbH,Dichtungen,100,6,7
+1182,Nordtrans GmbH,Kabelbinder,50,9,11
+1183,Bauer KG,Schrauben,500,3,6
+1184,Nordtrans GmbH,Muttern,100,5,7
+1185,Bauer KG,Dichtungen,100,6,5
+1186,Krause und Sohn,Schrauben,200,4,4
+1187,Schmidt GmbH,Federn,100,5,7
+1188,Krause und Sohn,Dichtungen,100,5,5
+1189,Krause und Sohn,Schrauben,500,4,5
+1190,Krause und Sohn,Federn,200,8,9
+1191,Schmidt GmbH,Kabelbinder,100,3,3
+1192,Mueller AG,Dichtungen,1000,5,6
+1193,Schmidt GmbH,Kabelbinder,1000,3,2
+1194,Schmidt GmbH,Kabelbinder,100,6,8
+1195,Nordtrans GmbH,Federn,1000,10,13
+1196,Mueller AG,Kabelbinder,200,5,8
+1197,Schmidt GmbH,Kabelbinder,50,10,7
+1198,Krause und Sohn,Schrauben,100,4,2
+1199,Mueller AG,Dichtungen,500,10,14
+1200,Krause und Sohn,Dichtungen,500,7,5
